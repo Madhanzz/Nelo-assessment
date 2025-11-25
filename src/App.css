@@ -1,0 +1,41 @@
+/* App.css */
+
+/* Optional: Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif; /* You can use any font */
+}
+
+/* Body styling */
+body {
+  background-color: #f9fafb; /* Tailwind's gray-50 equivalent */
+}
+
+/* Optional: Style all forms globally */
+form {
+  background-color: #ffffff; /* Tailwind white */
+  border-radius: 0.5rem; /* Rounded corners */
+  padding: 2rem; /* Padding inside form */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Shadow */
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Input fields */
+input {
+  border: 1px solid #d1d5db; /* Tailwind gray-300 */
+  border-radius: 0.375rem; /* Rounded */
+  padding: 0.5rem 0.75rem;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2563eb; /* Tailwind blue-600 */
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3); /* Focus ring */
+}
